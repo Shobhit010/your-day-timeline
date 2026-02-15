@@ -1,0 +1,7 @@
+{
+  "name": "Your Day as a Timeline",
+  "description": "A premium, reflection-driven 24-hour timeline visualizer that helps users see, understand, and optimize their daily rhythms through interactive design and AI-powered insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
